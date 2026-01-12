@@ -330,3 +330,4 @@ Based on your understanding and usage, determine the commands required to perfor
 1.  Introducing KAPE, [[https://binaryforay.blogspot.com/2019/02/introducing-kape.html]](https://binaryforay.blogspot.com/2019/02/introducing-kape.html)
 
 2.  Introduction to KAPE, [[https://cyberforensicator.com/2019/03/18/introduction-to-kape/]](https://cyberforensicator.com/2019/03/18/introduction-to-kape/) 
+
